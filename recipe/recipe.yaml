@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.7"
+  version: "0.0.8"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langchain-agentcore-codeinterpreter/langchain_agentcore_codeinterpreter-${{ version }}.tar.gz
-  sha256: 4ab9094c26d2880bf007386d3d1da8c5fc279b0553cec7225ad1f789e6a6bcce
+  sha256: 5dbd7391022de4f1983b5f57be01cd8b8bb8dca91bdfae1ac3e1cc1ed1896de9
 
 build:
   number: 0
@@ -24,8 +24,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - deepagents >=0.1.0
-    - bedrock-agentcore >=1.1.4
+    - deepagents >=0.5.6
+    - bedrock-agentcore >=1.1.5
     - boto3 >=1.42.42
 
 tests:
