@@ -24,8 +24,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - deepagents >=0.1.0
-    - bedrock-agentcore >=1.1.4
+    - deepagents >=0.5.6
+    - bedrock-agentcore >=1.1.5
     - boto3 >=1.42.42
 
 tests:
